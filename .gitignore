@@ -1,0 +1,7 @@
+build/
+tools/apksig.jar
+tools/*.class
+*.jks
+*.p12
+*.keystore
+keystore-sifre.txt
