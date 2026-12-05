@@ -3,6 +3,12 @@
 Android için WebView tabanlı 3B oyun. Oyunun tamamı `www/game.html` içinde (three.js ile). `www/index.html` küçük bir başlatıcıdır:
 internetten indirilmiş daha yeni bir sürüm varsa onu, yoksa telefondaki `game.html`'i açar.
 
+## Sürüm 13 yenilikleri
+- **Bütün oyunlar bağlı herkesle:** Yılan Arenası, Macera/Serbest Maden, Futbol (Kupa, takım kapışması: Mavi vs Yeşil) ve Yarış
+  artık o an bağlı olan tüm telefonlarla (6 kişiye kadar) oynanır. Oyun ortasında bağlanan kişi madende ve futbolda hemen katılır.
+- **Hazır lobisi:** kurucu bir oyun seçince (veya Arena/Robo seçim ekranını açınca) diğer telefonlarda otomatik seçim ekranı açılır;
+  herkes karakterini seçip 👍 HAZIRIM der. Kurucu kimin hazır olduğunu görür, herkes hazır olunca başlatır.
+
 ## Sürüm 12 yenilikleri
 - **Çok oyunculu:** bir telefon oyunu kurar, 5 telefona kadar katılabilir.
 - **Misafir lobisi:** bağlanan kişi beklerken Arena ve Robo karakterini seçer, kuran telefona "oyun iste" gönderir.
@@ -32,7 +38,7 @@ Yeni APK yalnızca Android tarafı (izinler, simge vb.) değişirse gerekir; o z
 
 ## APK oluşturma
 ```
-python3 tools/build_apk.py 12 12.0
+python3 tools/build_apk.py 13 13.0
 ```
-Çıktı: `build/3DMacera_v12.apk`. Başlatıcıdaki `BUILTIN` sayısını da APK sürümüyle aynı yapın. İmza anahtarı (`gokhanyagiz.p12` + `keystore-sifre.txt`) depoya
+Çıktı: `build/3DMacera_v13.apk`. Başlatıcıdaki `BUILTIN` sayısını da APK sürümüyle aynı yapın. İmza anahtarı (`gokhanyagiz.p12` + `keystore-sifre.txt`) depoya
 eklenmez; aynı anahtarı saklayın, yoksa sonraki sürümler eski uygulamanın üstüne kurulamaz.

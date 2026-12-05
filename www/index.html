@@ -14,7 +14,7 @@
 /* Başlatıcı: internetten indirilmiş daha yeni bir oyun sürümü varsa onu, yoksa telefondaki game.html'i açar.
    Yeni sürüm iki kez üst üste açılamazsa (çökerse) silinir ve telefondaki sürüme dönülür. */
 (function(){
-  var BUILTIN=12,html=null,ls=null;
+  var BUILTIN=13,html=null,ls=null;
   try{ls=window.localStorage;}catch(e){}
   function run(h){setTimeout(function(){document.open();document.write(h);document.close();},0);}
   function builtin(){var x=new XMLHttpRequest();x.open('GET','game.html',true);
